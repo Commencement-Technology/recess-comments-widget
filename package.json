@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/yakkomajuri/recess-comments-snippet#readme",
   "dependencies": {
-    "terser": "^5.29.2"
+    "terser": "^5.51.3"
   }
 }
